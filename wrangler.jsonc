@@ -1,9 +1,18 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "giftguard-api",
   "main": "src/index.js",
   "compatibility_date": "2026-12-04",
   "workers_dev": true,
+  "keep_vars": true,
+  "vars": {
+    "ADMIN_IDS": "5588574631,8476691239",
+    "APP_ORIGIN": "https://giftguard-app.zaharsagdullin2.workers.dev",
+    "BOT_USERNAME": "GiftGuardapp",
+    "CUSTODY_USERNAME": "GiftGuardAdmin",
+    "INIT_DATA_MAX_AGE_SECONDS": "86400",
+    "WEBAPP_URL": "https://giftguard-app.zaharsagdullin2.workers.dev/"
+  },
   "d1_databases": [
     {
       "binding": "DB",
