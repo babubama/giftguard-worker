@@ -19,5 +19,10 @@
       "database_name": "giftguard-db",
       "database_id": "94273a40-7ee5-4fc6-8748-89ecc6375887"
     }
-  ]
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  }
 }
